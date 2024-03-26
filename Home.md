@@ -1,3 +1,3 @@
 Welcome to the readthedocs_template wiki!
 
-test
+This is a test page 1.
